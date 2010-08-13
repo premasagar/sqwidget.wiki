@@ -54,3 +54,4 @@ This needs explaining a bit.  Template pages aren't ever displayed as such -- th
 - a script element (or elements) for the controller for this template
 - script elements (type="text/template") that define named templates for overlays, lightboxes, other views and widget pages.
 And then the template body element that contains the default template for this widget (ie. the initial widget content).
+# and then load you page into your browser.  Done.
