@@ -1,0 +1,10 @@
+Sqwidget is a jQuery-based widget toolkit, for the rapid development and deployment of simple or complex multi-platform JavaScript widget applications.
+
+h2. Quick Start
+
+To use Sqwidget, you need to do the following:
+
+# Load the sqwidget.js library into the page that will present your widgets.  Do that by putting this in the head of your html page:
+@<script src="sqwidget.js" type="text/javascript" charset="utf-8"></script>@
+# Place a @<div>@ containing your widgets in the page.
+# Create a template file (html) containing your widget html and scripts, and templates.
