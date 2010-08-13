@@ -1,4 +1,26 @@
-A sqwidget widget is defined in a Sqwidget template file.  This defines the behaviours, dependencies, html templates and controller javascript for a type of widget.
+A sqwidget widget is defined in a Sqwidget template file.  This defines the behaviours, dependencies, html templates and controller javascript for a type of widget.  When we talk about templates here, we are talking about the template of a whole widget, not just an html template.
+
+__This is still under development, so the way templates behave may well change in the future, though it is converging to a nice tidy way of making widgets.__
+
+h3. How are template files used?
+
+Templates are named in the src property of an embed code. The src property indicates which template to load.
+
+A widget is normally full specified in a template file.
+
+
+h3. What is in a template?
+
+Templates contain the following:
+
+* configuration, which includes setting, plugin dependencies, name, description and similar
+* templated html to display in the widget.  Multiple templates are supported, which can be set or rendered into the whole or part of the widget
+* CSS, either linked to or embedded, for the display of the widget
+* controller javascript, to implement interactive and special features
+
+
+h3. Format
+
 
 h3. Configuration and Settings
 
