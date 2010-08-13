@@ -1,0 +1,4 @@
+The argonaut plugin provides easy, enhanced JSON and JSONP request and object caching.
+
+Requires:
+* jStorage for offline storage (but works without that)
