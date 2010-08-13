@@ -2,7 +2,7 @@ Sqwidget is a jQuery-based widget toolkit, for the rapid development and deploym
 
 h2. Quick Start
 
-To use Sqwidget, you need to do the following:
+Here's a quick five step process to building a Sqwidget widget. 
 
 # Create an html page
 # Load the sqwidget.js library into the page that will present your widgets.  Do that by putting this in the head of your html page:
