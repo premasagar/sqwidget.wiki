@@ -25,4 +25,6 @@ h4. loading
 
 h4. error handling
 
-h2. Template Tags
+h3. Template Tags
+
+h3. Template engine selection
