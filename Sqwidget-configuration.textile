@@ -1,0 +1,22 @@
+Sqwidget has global configuration options that apply to Sqwidget as a whole -- that is, to all the widgets on the page where Sqwidget is loaded.   These usually don't need to be set but may be useful for advanced or strange situations.
+
+h2. Setting Global Configuration options
+
+<pre><code>
+Sqwidget.globalConfig({
+ ... configuration options ...
+});
+</code></pre>
+
+h2. Getting Global Configuration
+<pre><code>
+config = Sqwidget.globalConfig();
+</code></pre>
+
+h2. Global Configuration options
+
+The following global config options are available:
+
+|_. Name  |_. Type |_. Description |_. Default Value |
+| development | Boolean | Set to @true@ to turn on development options (see [[Developing Sqwidgets]]) | @false@ |
+| experimental | Boolean | Set to @true@ to turn on experimantal (non-core) features | @false@ |
