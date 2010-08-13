@@ -22,14 +22,18 @@ h3. Format
 Sqwidget supports template files in two forms:
 
 # HTML, with a bunch of @<script>@ and resource elements in the head of the HTML.
-# Javascript compiled, where the HTML form above is made available as a @<script>@ tag loadable javascript function.  To make this, you'll need to use the jsonpx compiler (reference?) or follow the escaping rules (ref)
+# Javascript compiled, where the HTML form above is made available as a @<script>@ tag loadable javascript function.  To make this, you'll need to use the jsonpx compiler (reference?) or follow the escaping rules (ref?).
 
-h4. HTML Form
+h4. HTML Template Files
 
+
+h4. Compiled Javascript
+
+
+h3. Template Configuration
 
 
 h3. HTML Templates
-
 
 
 h4. Dependencies
