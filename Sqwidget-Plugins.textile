@@ -1,0 +1,2 @@
+* [[messaging]] - provides widget-to-widget messaging for widgets in the same page
+* [[argonaut]] - provides JSON and JSONP loading and offline or in-memory cache
