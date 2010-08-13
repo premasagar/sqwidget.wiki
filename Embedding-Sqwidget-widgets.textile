@@ -1,9 +1,9 @@
 h2. Simple Embedding
 
-.. sample embed strings ..
-.. what an embed looks like ..
--- what can be controlled via embedding
--- what can't be controlled via embedding
+* sample embed strings ..
+* what an embed looks like ..
+* what can be controlled via embedding
+* what can't be controlled via embedding
 
 h3. Embed settings and config
 
