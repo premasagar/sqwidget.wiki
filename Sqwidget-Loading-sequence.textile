@@ -1,4 +1,4 @@
-h3. How sqwidgets and templates are loaded:
+h3. How Sqwidget widgets and templates are loaded:
 
 # sqwidget.js loaded
 # sqwidget.ready locates embedded wigets .. if set to automatic
