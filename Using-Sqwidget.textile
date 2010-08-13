@@ -9,8 +9,8 @@ Here's a quick five step process to building a Sqwidget widget.
 @<script src="sqwidget.js" type="text/javascript" charset="utf-8"></script>@
 # Place a @<div>@ containing your widget in the page with some @data-sqwidget@ attributes and an @id@ attribute and  initial content to display before the widget loads. For example:
 <pre><code>
-<div id="bbcwidget"
-     data-sqwidget="template:template1.html"
+<div id="currency"
+     data-sqwidget="src:template1.html"
      data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
 </code></pre>
 # Create a template file (html) containing your widget html and scripts, and templates.  The template file looks something like this:
@@ -18,7 +18,7 @@ Here's a quick five step process to building a Sqwidget widget.
 <!doctype html>
 <html>
 <head>
-    <title>BBC Sqwidget</title>
+    <title>Currency Sqwidget</title>
     <script>
     // config widget template
     widget.config({
@@ -28,10 +28,10 @@ Here's a quick five step process to building a Sqwidget widget.
       "desc": "Lorem ipsum",
       "url": "http://example.com/widget", // get the widget, via your taskbar
       "ui": "hostpage",
-      "dependencies": {
-        "nitelite": "1.3.1",
-        "appleofmyiframe": "0.3.3"
-      }
+      "dependencies": [
+        "nitelite"'
+        "appleofmyiframe"
+      ]
     });
    </script>
    <script type="text/javascript" charset="utf-8">
@@ -50,7 +50,7 @@ Here's a quick five step process to building a Sqwidget widget.
 </html>
 </code></pre>
 This needs explaining a bit.  Template pages aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget div. So, this page @<head>@ contains:
-- a script element that calls template.register() with config information for this sqwidget template, 
+- a script element that calls wodget.config() with config information for this sqwidget template, 
 - a script element (or elements) for the controller for this template
 - script elements (type="text/template") that define named templates for overlays, lightboxes, other views and widget pages.
 And then the template body element that contains the default template for this widget (ie. the initial widget content).
