@@ -1,6 +1,5 @@
-
 Useful pages:
-* [[Getting Started with Sqwidget]]
+* [[Using Sqwidget]]
 * [[Sqwidget Settings]]
 * [[Sqwidget Templates]]
 * [[Samples]]
