@@ -27,5 +27,5 @@ The following global config options are available:
 | automatic | Boolean | Set to @false@ to prevent Sqwidget from automatically finding, loading and starting all widgets in the page. Normally leave this on automatic, but set to false if you want to add your own @Sqwidget.ready()@ function to load widgets (see [[Sqwidget.ready()]]) | @true@ |
 | charset | String | Set to the default charset for widget template documents | @'utf-8'@ |
 | jQuery | Object | It's complicated. See the source for sqwidget.js :-) | see source |
-| basePath | String | The base path or relative path to sqwidget.js  or an absolute URL (including http:// etc) for widget resources, like plugins, CSS and other external loads | '' (empty string) (so that makes the basePath the same folder that sqwidget.js is in |
-| pluginPath | String | Either an absolute URL for a path to the place plugins are kept, or a path relative to the @baseURL@ | @plugins/@ |
+| basePath | String | The base path or relative path to sqwidget.js  or an absolute URL (including http:// etc) for widget resources, like plugins, CSS and other external loads.  This is overridden by the basePath setting in widget.config in templates. | '' (empty string) (so that makes the basePath the same folder that the widget page where the embed code is. |
+| pluginPath | String | Either an absolute URL for a path to the place plugins are kept, or a path relative to the @baseURL@. This is overridden by the pluginPath setting in widget.config in templates. | @plugins/@ |
