@@ -1,0 +1,3 @@
+If you leave Sqwidget alone (that is, you don't set the automatic config option to @false@) Sqwidget will find, load and start all widgets on the page.
+
+However, setting automatic to @false@ gives you the chance to manage the process in your own script..  This page will explain what needs to be done to get the widgets loaded and started in a controlled manual way.  Soon.
