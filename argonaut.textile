@@ -1,7 +1,13 @@
 The argonaut plugin provides easy, enhanced JSON and JSONP request and object caching.
 
-Requires:
+h2. Basics
+
+h3.Requires:
 * jQuery
 
 Optional dependency:
 * jStorage for offline storage (but works without that)
+
+h2. How to use
+
+h3. Static JSONP
