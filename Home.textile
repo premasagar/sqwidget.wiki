@@ -1,1 +1,7 @@
-Welcome to the sqwidget wiki!
+
+Useful pages:
+* [[Getting Started with Sqwidget]]
+* [[Sqwidget Settings]]
+* [[Sqwidget Templates]]
+* [[Samples]]
+* [[FAQ]]
