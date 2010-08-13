@@ -5,7 +5,7 @@ h2. Quick Start
 Here's a quick -five- four step process to building a Sqwidget widget. 
 
 # Create an html page
-# Place a @<div>@ containing your widget in the page with some @data-sqwidget@ attributes and an @id@ attribute and  initial content to display before sqwidget fires up and loads the widget, or to handle the no-javascript case. For example:
+# Add the widget embed code and sqwidget script tag to it like this... Place a @<div>@ containing your widget in the page with some @data-sqwidget@ attributes and an @id@ attribute and  initial content to display before sqwidget fires up and loads the widget, or to handle the no-javascript case. For example:
 <pre><code>
 <div id="currency"
      data-sqwidget="src:template1.html"
