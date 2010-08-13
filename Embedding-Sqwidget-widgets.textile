@@ -7,9 +7,17 @@ h2. Simple Embedding
 
 h3. Embed settings and config
 
+Two attributes are used to provide sqwidget settings.  
+
 h4. @data-sqwidget@ settings
+Key:value pairs, separated by ;
+
 * template
 * ui
 * css control
+* id
 
 h4. @data-sqwidget-settings@ settings
+Key:value pairs, separated by ;
+
+* based on user's own needs 
