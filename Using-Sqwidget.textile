@@ -4,7 +4,15 @@ h2. Quick Start
 
 To use Sqwidget, you need to do the following:
 
+# Create an html page
 # Load the sqwidget.js library into the page that will present your widgets.  Do that by putting this in the head of your html page:
 @<script src="sqwidget.js" type="text/javascript" charset="utf-8"></script>@
-# Place a @<div>@ containing your widgets in the page.
+# Place a @<div>@ containing your widget in the page with some @data-sqwidget@ attributes and an @id@ attribute and  initial content to display before the widget loads. For example:
+<pre>
+<code>
+<div id="bbcwidget"
+     data-sqwidget="template:template1.html"
+     data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
+</code>
+</pre>
 # Create a template file (html) containing your widget html and scripts, and templates.
