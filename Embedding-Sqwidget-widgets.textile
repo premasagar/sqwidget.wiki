@@ -10,11 +10,9 @@ h3. Embed settings and config
 Two attributes are used to provide sqwidget settings.  
 
 h4. @data-sqwidget@ settings
-Key:value pairs, separated by ;
+Key:value pairs, separated by ';'.  Escape semicolons if they are needed inside attribute values
 
-* template
-* ui
-* css control
+* src
 * id
 
 h4. @data-sqwidget-settings@ settings
