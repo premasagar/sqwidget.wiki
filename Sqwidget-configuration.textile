@@ -26,3 +26,6 @@ The following global config options are available:
 | experimental | Boolean | Set to @true@ to turn on experimantal (non-core) features (see [[Experimental Features]] | @false@ |
 | automatic | Boolean | Set to @false@ to prevent Sqwidget from automatically finding, loading and starting all widgets in the page. Normally leave this on automatic, but set to false if you want to add your own @Sqwidget.ready()@ function to load widgets (see [[Sqwidget.ready()]]) | @true@ |
 | charset | String | Set to the default charset for widget template documents | @'utf-8'@ |
+| jQuery | Object | It's complicated. See the source for sqwidget.js :-) | see source |
+| baseURL | String | The base URL (including http:// etc) for widget resources, like plugins, CSS and other external loads | '' (empty string) |
+| pluginPath | String | Either an absolute URL for a path to the place plugins are kept, or a path relative to the @baseURL@ | @plugins/@ |
