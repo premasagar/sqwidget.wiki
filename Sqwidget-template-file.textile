@@ -11,10 +11,15 @@ h4. UI
 h3. Templates
 
 h4. How templates work
+
 h4. How templates are defined
+
 h4. Special template ids -- and their uses
+
 h5. loading
+
 h5. body
+
 h5. error
 
 h3. Widget controller javascript
