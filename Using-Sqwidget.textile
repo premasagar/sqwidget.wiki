@@ -8,16 +8,13 @@ To use Sqwidget, you need to do the following:
 # Load the sqwidget.js library into the page that will present your widgets.  Do that by putting this in the head of your html page:
 @<script src="sqwidget.js" type="text/javascript" charset="utf-8"></script>@
 # Place a @<div>@ containing your widget in the page with some @data-sqwidget@ attributes and an @id@ attribute and  initial content to display before the widget loads. For example:
-<pre>
-<code>
+<pre><code>
 <div id="bbcwidget"
      data-sqwidget="template:template1.html"
      data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
-</code>
-</pre>
+</code></pre>
 # Create a template file (html) containing your widget html and scripts, and templates.  The template file looks something like this:
-<pre>
-<code>
+<pre><code>
 <!doctype html>
 <html>
 <head>
@@ -51,5 +48,9 @@ To use Sqwidget, you need to do the following:
     <p>Hello world - this is the default body template</p>
 </body>
 </html>
-</code>
-</pre>
+</code></pre>
+This needs explaining a bit.  Template pages aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget div. So, this page @<head>@ contains:
+- a script element that calls template.register() with config information for this sqwidget template, 
+- a script element (or elements) for the controller for this template
+- script elements (type="text/template") that define named templates for overlays, lightboxes, other views and widget pages.
+And then the template body element that contains the default template for this widget (ie. the initial widget content).
