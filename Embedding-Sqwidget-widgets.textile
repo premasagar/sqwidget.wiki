@@ -1,0 +1,15 @@
+h2. Simple Embedding
+
+.. sample embed strings ..
+.. what an embed looks like ..
+-- what can be controlled via embedding
+-- what can't be controlled via embedding
+
+h3. Embed settings and config
+
+h4. @data-sqwidget@ settings
+h5. template
+h5. ui
+h5. css control
+
+h4. @data-sqwidget-settings@ settings
