@@ -12,7 +12,7 @@ Here's a quick -five- four step process to building a Sqwidget widget.
      data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
 <script src="sqwidget.js" type="text/javascript" charset="utf-8" async="async"></script>
 </code></pre>
-# Create a template file (html) containing your widget html and scripts, and templates.  The template file looks something like this:
+# Create a template file (template1.html) containing your widget html and scripts, and templates.  The template file looks something like this:
 <pre><code>
 <!doctype html>
 <html>
@@ -28,7 +28,7 @@ Here's a quick -five- four step process to building a Sqwidget widget.
       "url": "http://example.com/widget", // get the widget, via your taskbar
       "ui": "hostpage",
       "dependencies": [
-        "nitelite"'
+        "nitelite",
         "appleofmyiframe"
       ]
     });
