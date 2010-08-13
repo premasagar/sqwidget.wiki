@@ -1,8 +1,15 @@
 A sqwidget widget is defined in a Sqwidget template file.  This defines the behaviours, dependencies, html templates and controller javascript for a type of widget.
 
+h3. Configuration and Settings
 <pre><code>
 
+h4. Dependencies
 
+h4. UI
+
+h4. 
+
+h3. Templates
 
 
 </code></pre>
