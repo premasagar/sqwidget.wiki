@@ -1,1 +1,3 @@
 Welcome to the Sqwidget wiki.  
+
+Start with [[Using Sqwidget]] or choose a page to the right -> 
