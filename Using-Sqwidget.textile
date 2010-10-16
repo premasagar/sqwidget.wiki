@@ -48,9 +48,9 @@ Here's a quick -five- four step process to building a Sqwidget widget.
 </body>
 </html>
 </code></pre>
-This needs explaining a bit.  Template pages aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget div. So, this page @<head>@ contains:
-- a script element that calls wodget.config() with config information for this sqwidget template, 
+This needs explaining a bit.  Template files aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget embed div. So, this page @<head>@ contains:
+- a script element that calls widget.config() with config information for this sqwidget template, 
 - a script element (or elements) for the controller for this template
 - script elements (type="text/template") that define named templates for overlays, lightboxes, other views and widget pages.
-And then the template body element that contains the default template for this widget (ie. the initial widget content).
+And then the template body element that contains the _default_ template for this widget (ie. the initial widget content).
 # and then load you page into your browser.  Done.
