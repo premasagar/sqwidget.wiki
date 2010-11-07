@@ -47,7 +47,6 @@ Here's a quick four step process to building a Sqwidget widget.  For more on get
     </body>
     </html>
 
-
    This needs explaining a bit.  Template files aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget embed div. So, this page `<head>` contains:
    * a script element that calls widget.config() with config information for this sqwidget template, 
    * a script element (or elements) for the controller for this template
