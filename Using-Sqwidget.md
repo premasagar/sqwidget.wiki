@@ -2,16 +2,18 @@ Sqwidget is a jQuery-based widget toolkit, for the rapid development and deploym
 
 ## Quick Start
 
-Here's a quick four step process to building a Sqwidget widget.  For more on getting started with Sqwidget, see the emerging Tutorial to show how we get widgets to work.
+Here's a quick four step process to building a Sqwidget widget.  For more on getting started with Sqwidget, see the emerging [[Tutorial]] to show how we get widgets to work.
 
-1. Create a new blank html page
+All you need to do is follow these four steps:
+
+1. Create a new blank html page in a text or html editor
 2. Add the widget embed code and sqwidget script tag to it like this... Place a `<div>` containing your widget in the page with some `data-sqwidget` attributes and an `id` attribute and  initial content to display before sqwidget fires up and loads the widget, or to handle the no-javascript case. For example:
 ```html
 <div id="currency" data-sqwidget="src:template1.html" data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
 <script src="sqwidget.js" type="text/javascript" charset="utf-8" async="async"></script>
 ```
         
-3. Create a template file (template1.html) containing your widget html and scripts, and templates.  The template file looks something like this:
+3. Create a template file (in this case the file is called `template1.html`) containing your widget html, scripts, and templates.  The template file looks something like this:
 
 ```html
 <!doctype html>
