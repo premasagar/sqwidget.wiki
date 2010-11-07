@@ -14,7 +14,6 @@ To quickly build a widget, here's all you need to do is follow these four steps:
 ```
         
 3. Create a template file (in this case the file is called `template1.html`) containing your widget html, scripts, and templates.  The template file looks something like this:
-
 ```html
 <!doctype html>
     <html>
