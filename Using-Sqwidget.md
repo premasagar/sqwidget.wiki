@@ -1,18 +1,20 @@
 Sqwidget is a jQuery-based widget toolkit, for the rapid development and deployment of simple or complex multi-platform JavaScript widget applications.
 
-## Quick Start ##
+## Quick Start
 
 Here's a quick four step process to building a Sqwidget widget.  For more on getting started with Sqwidget, see the emerging Tutorial to show how we get widgets to work.
 
 1. Create a new blank html page
 2. Add the widget embed code and sqwidget script tag to it like this... Place a `<div>` containing your widget in the page with some `data-sqwidget` attributes and an `id` attribute and  initial content to display before sqwidget fires up and loads the widget, or to handle the no-javascript case. For example:
-
-    <div id="currency" data-sqwidget="src:template1.html" data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
-    <script src="sqwidget.js" type="text/javascript" charset="utf-8" async="async"></script>
+```html
+<div id="currency" data-sqwidget="src:template1.html" data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
+<script src="sqwidget.js" type="text/javascript" charset="utf-8" async="async"></script>
+```
         
 3. Create a template file (template1.html) containing your widget html and scripts, and templates.  The template file looks something like this:
 
-    <!doctype html>
+```html
+<!doctype html>
     <html>
     <head>
         <title>Currency Sqwidget</title>
@@ -45,7 +47,7 @@ Here's a quick four step process to building a Sqwidget widget.  For more on get
         <p>Hello world - this is the default body template</p>
     </body>
     </html>
-
+```
    This needs explaining a bit.  Template files aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget embed div. So, this page `<head>` contains:
    * a script element that calls widget.config() with config information for this sqwidget template, 
    * a script element (or elements) for the controller for this template
