@@ -21,4 +21,24 @@ So, what is a widget specification and how does it work?  Well, the widget speci
 
 All that probably doesn't mean much yet, so let's look at a full example of the simplest possible widget.
 
+## The simplest example
 
+Here's probably the simplest widget specification:
+
+```html
+<!doctype html>
+<html>
+<head>
+    <title>text sqwidget</title>
+</head>
+<body>
+    <p><strong>This is the widget</strong></p>
+</body>
+</html>
+```
+
+Because the default behaviour of Sqwidget is to display the body section of the specification in the div as the widget, this widget does nothing but display <strong>This is the widget</strong>.
+
+You can find this example in the sqwidget repository at `samples/tutorial/part1/index.html`.
+
+## 
