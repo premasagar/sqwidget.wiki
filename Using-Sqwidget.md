@@ -12,7 +12,6 @@ Here's a quick four step process to building a Sqwidget widget.  For more on get
         
 3. Create a template file (template1.html) containing your widget html and scripts, and templates.  The template file looks something like this:
 
-
     <!doctype html>
     <html>
     <head>
