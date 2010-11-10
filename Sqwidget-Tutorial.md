@@ -10,16 +10,53 @@ Here's the simplest possible embed code:
     <div data-sqwidget="src:spec.html"></div>
     <script type="text/javascript" charset="utf-8" src="sqwidget.js"></script>
 ```
-How does this work?  Well, once sqwidget.js is loaded, and once the DOM is settled, sqwidget code is executed that goes and looks for any divs in the page that have a `data-sqwidget` attribute.  In this case, the `data-sqwidget` attribute is set to `src:spec.html`. This tells sqwidget to load the widget specification file from spec.html and use that to populate this div with the spec.html widget.
+How does this work?  Well, once sqwidget.js is loaded it arranges to load jQuery for itself. Then, once the DOM is settled, sqwidget code is executed that goes and looks for any divs in the page that have a `data-sqwidget` attribute.  In this case, the `data-sqwidget` attribute is set to `src:spec.html`. This tells sqwidget to load the widget specification file from spec.html and use that to populate this div with the spec.html widget.
 
-So, what is a widget specification and how does it work?  Well, the widget specification contains:
+So, what is a widget specification and how does it work?  
 
-1. A default template (html) code for the widget
-1. Other templates that can be loaded into the widget using javascript.
-1. Configuration and settings specified in javascript, including the loading of Sqwidget plugins to add features.
-1. javascript controller code to enable interaction in the widget.
+A widget spec can be:
 
-All that probably doesn't mean much yet, so let's look at a full example of the simplest possible widget.
+* a plain text document
+* a snippet of html
+* a full html specification file, which can include:
+  * a default template in the html `<body>` which is rendered into the widget
+  * `<style>` elements in the `<head>` that are added to the destination page
+  * JavaScript `<script>` elements that are configuration or widget controller code
+  * Templates contained in `<script type="text/template">` elements
+
+So, let's start at the simplest and work up to a complex example.
+
+## Hello World
+
+The simplest widget is a text string that can be embedded somewhere else.  The embed code looks like this:
+
+```html
+        <div data-sqwidget="src:helloworld.html"></div>
+```
+
+and the specification file looks like this:
+
+```
+hello world
+```
+
+The result here is that the string 'hello world' is embedded into the embed `<div>`.
+    
+## Inserting an HTML snippet
+
+```html
+        <div data-sqwidget="src:helloworld.html"></div>
+```
+and the specification file looks like this:
+
+```html
+<strong>Colours</strong>
+<ul>
+    <li>red</li>
+    <li>green</li>
+    <li>blue</li>
+</ul>
+```
 
 ## The simplest example
 
