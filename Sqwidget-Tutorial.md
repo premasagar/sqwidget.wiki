@@ -31,12 +31,12 @@ So, let's start at the simplest and work up to a complex example.
 The simplest widget is a text string that can be embedded somewhere else.  The embed code looks like this:
 
 ```html
-        <div data-sqwidget="src:helloworld.html"></div>
+<div data-sqwidget="src:helloworld.html"></div>
 ```
 
 and the specification file looks like this:
 
-```
+```html
 hello world
 ```
 
@@ -45,8 +45,9 @@ The result here is that the string 'hello world' is embedded into the embed `<di
 ## Inserting an HTML snippet
 
 ```html
-        <div data-sqwidget="src:helloworld.html"></div>
+<div data-sqwidget="src:hellohtml.html"></div>
 ```
+
 and the specification file looks like this:
 
 ```html
@@ -58,24 +59,55 @@ and the specification file looks like this:
 </ul>
 ```
 
-## The simplest example
+## A full html document specification
 
-Here's probably the simplest widget specification:
+The embed code still looks the same:
 
 ```html
-<!doctype html>
-<html>
-<head>
-    <title>text sqwidget</title>
-</head>
-<body>
-    <p><strong>This is a sqwidget widget</strong></p>
-</body>
-</html>
+<div data-sqwidget="src:fullhtml.html"></div>
 ```
 
-Because the default behaviour of Sqwidget is to display the body section of the specification in the div as the widget, this widget does nothing but display <strong>This is a sqwidget widget</strong>.
+And the specification contains multiple parts, including widget css, a default template, and some controller JavaScript:
 
-You can find this example in the sqwidget repository at `samples/tutorial/part1/index.html`.
+```html
 
-## 
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #mywidget {
+                font-size:1.2em;
+                font-family:sans-serif;
+                color:#336;
+            }
+            #mywidget li {
+                padding:0.5em;
+                list-style:none;
+                width:10em;
+            }
+            #mywidget .r {background-color:#fcc;}
+            #mywidget .g {background-color:#cfc;}
+            #mywidget .b {background-color:#ccf;}
+            #mywidget .black {background-color:#333; color:#fff;}
+        </style>
+    </head>
+    
+    <body>
+        <div id=mywidget>
+            <strong>Colours</strong>
+            <ul id=colours>
+                <li class=r>red</li>
+                <li class=g>green</li>
+                <li class=b>blue</li>
+            </ul>
+        </div>
+        
+        
+        <script>
+            document.getElementById("colours").innerHTML +=
+                "<li class='black'>black</li>";
+        </script>
+    </body>
+</html>
+
+```
