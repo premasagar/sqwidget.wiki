@@ -32,12 +32,12 @@ Here's probably the simplest widget specification:
     <title>text sqwidget</title>
 </head>
 <body>
-    <p><strong>This is the widget</strong></p>
+    <p><strong>This is a sqwidget widget</strong></p>
 </body>
 </html>
 ```
 
-Because the default behaviour of Sqwidget is to display the body section of the specification in the div as the widget, this widget does nothing but display <strong>This is the widget</strong>.
+Because the default behaviour of Sqwidget is to display the body section of the specification in the div as the widget, this widget does nothing but display <strong>This is a sqwidget widget</strong>.
 
 You can find this example in the sqwidget repository at `samples/tutorial/part1/index.html`.
 
