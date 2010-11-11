@@ -135,8 +135,9 @@ We can add CSS specific to the widget in a `<style>` tag in the head, and add co
 ```
 Here we call the `widget.ready()` method giving it a function to call once the widget is ready.  Ready, here, means the DOM has loaded, jQuery and sqwidget are loaded, and everything is ready for the widget to do something.   Calling `widget.ready()` stops sqwidget automatically rendering the default template (the body).
 
-So, once the widget is ready, we are calling `widget.setTemplate('default', {...}` which renders the default template -- the body -- with an object of parameters to replace template tags with. 
+So, once the widget is ready, we are calling `widget.setTemplate('default', {...})` which renders the default template -- the body -- with an object of parameters to replace template tags with. 
 
 Typically, most widgets will call widget.ready() with their own function to kick off interactive elements of the widget.
+
 
 
