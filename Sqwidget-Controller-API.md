@@ -26,19 +26,13 @@ See [[Sqwidget configuration]] for details.
 
 The tim micro-templating engine is available in sqwidget to render html to your widget.  If you have defined templates inside  `<script type="text/template">` in your widget source, then you can use the following methods to render these templates:
 
-**widget.render(html, contents, place)**
+**widget.render(html, [contents, [place]])**
 
-Renders, via the time templating engine, `html`, templated with the keys of the object `contents` to the DOM element or jQuery object `place`
+Renders, via the time templating engine, `html`, templated with the keys of the object `contents` to the DOM element or jQuery object `place`. If `place` is not provided, the template is rendered to the whole widget container.
  
-**widget.setTemplate(id, contents, place)**
+**widget.setTemplate(id, [contents, [place]])**
 
-Renders the text/template template identified by id `id' templated with the keys of the object `contents` to the DOM element or jQuery object `place`
-
-
-
-
-
-
+Renders the text/template template identified by id `id' templated with the keys of the object `contents` to the DOM element or jQuery object `place`.  If `place` is not provided, the template is rendered to the whole widget container.
 
 
 
