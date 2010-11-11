@@ -32,11 +32,12 @@ Renders, via the time templating engine, `html`, templated with the keys of the 
  
 **widget.setTemplate(id, [contents, [place]])**
 
-Renders the text/template template identified by id `id' templated with the keys of the object `contents` to the DOM element or jQuery object `place`.  If `place` is not provided, the template is rendered to the whole widget container.
-
+Renders the text/template template identified by id `id` templated with the keys of the object `contents` to the DOM element or jQuery object `place`.   If  `place` is not provided, the template is rendered to the whole widget container.
 
 
 ## Plugins ##
 
-## Stuff
+## Settings ##
+
+
 
