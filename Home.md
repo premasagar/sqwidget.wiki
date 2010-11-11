@@ -2,3 +2,5 @@ Welcome to the Sqwidget wiki. _[This documentation is utterly pre-alpha. Watch t
 
 Get started by reading the [[Sqwidget Tutorial]].
 
+Reference Documents:
+* Sqwidget API
