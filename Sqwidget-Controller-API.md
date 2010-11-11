@@ -18,6 +18,19 @@ When controller code is executed, it has the following available to the controll
 
 These objects gives the basics needed to get working on a widget in the controller code.
 
+## Readiness
+
+When Sqwidget has finished loading your widget and all its plugin dependencies, it will do one of two things:
+
+1. If you haven't called `widget.ready(fn)`, then sqwidget will render the default template (normally the contents of the widget source `<body>` tag) into the widget container.
+1. If you have already called `widget.ready(fn)` with a function, it will call this function when the DOM has settled, and both jQuery and sqwidget are ready.
+
+Normally, interactive widgets will always call `widget.ready(fn)` with a function.
+
+**widget.ready(function())**
+
+Supply a function to sqwidget that will be run when the widget is ready.
+
 ## Configuring Sqwidget
 
 See [[Sqwidget configuration]] for details.
