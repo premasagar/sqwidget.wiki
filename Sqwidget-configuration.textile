@@ -2,14 +2,15 @@ Sqwidget has global configuration options that apply to Sqwidget as a whole -- t
 
 Each widget template and widget itself has its own configuration separate  to this.   Use this for the global configuration of Sqwidget -- which will mostly happen for development purposes or for special circumstances. 
 
-h2. Setting Global Configuration options
+h2. Setting global configuration options
 
-<pre><code>
+```js
+
 Sqwidget.globalConfig({
  ... configuration options ...
 });
-</code></pre>
 
+```
 h2. Getting Global Configuration
 
 You can read the global configuration back into and object like this:
