@@ -137,7 +137,7 @@ Here we call the `widget.ready()` method giving it a function to call once the w
 
 So, once the widget is ready, we are calling `widget.setTemplate('default', {...})` which renders the default template -- the body -- with an object of parameters to replace template tags with. 
 
-Typically, most widgets will call widget.ready() with their own function to kick off interactive elements of the widget.
+Typically, most widgets will call `widget.ready()` with their own function to kick off interactive elements of the widget.
 
 
 
