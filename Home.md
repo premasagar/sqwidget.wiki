@@ -4,4 +4,4 @@ Get started by reading the [[Sqwidget Tutorial]].
 
 Reference Documents:
 
-* Sqwidget API
+* [[Sqwidget API]]
