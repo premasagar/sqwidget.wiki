@@ -1,11 +1,10 @@
 Sqwidget has global configuration options that apply to Sqwidget as a whole -- that is, to all the widgets on the page where Sqwidget is loaded.   These usually don't need to be set but may be useful for advanced or strange situations.
 
-Each widget template and widget itself has its own configuration separate  to this.   Use this for the global configuration of Sqwidget -- which will mostly happen for development purposes or for special circumstances. 
+Each widget template and widget itself has its own configuration separate  to this.   Use this for the global configuration of Sqwidget -- which will mostly happen for development purposes or for special circumstances.   You can do this from and page that has @sqwidget.js@ loaded.  When you load @sqwidget.js@, it provides the global sqwidget object, Sqwidget.
 
-h2. Setting global configuration options
+h2. Setting global Sqwidget configuration
 
 ```js
-
 Sqwidget.globalConfig({
  ... configuration options ...
 });
@@ -14,9 +13,9 @@ Sqwidget.globalConfig({
 h2. Getting Global Configuration
 
 You can read the global configuration back into and object like this:
-<pre><code>
+```js
 config = Sqwidget.globalConfig();
-</code></pre>
+```
 
 h2. Global Configuration options
 
