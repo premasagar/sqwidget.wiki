@@ -10,6 +10,7 @@ Here's the simplest possible embed code:
     <div data-sqwidget="src:spec.html"></div>
     <script type="text/javascript" charset="utf-8" src="sqwidget.js"></script>
 ```
+
 How does this work?  Well, once sqwidget.js is loaded it arranges to load jQuery for itself. Then, once the DOM is settled, sqwidget code is executed that goes and looks for any divs in the page that have a `data-sqwidget` attribute.  In this case, the `data-sqwidget` attribute is set to `src:spec.html`. This tells sqwidget to load the widget specification file from spec.html and use that to populate this div with the spec.html widget.
 
 So, what is a widget specification and how does it work?  
