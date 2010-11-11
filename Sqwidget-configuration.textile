@@ -10,9 +10,11 @@ Sqwidget.globalConfig({
 });
 
 ```
+
 h2. Getting Global Configuration
 
 You can read the global configuration back into and object like this:
+
 ```js
 config = Sqwidget.globalConfig();
 ```
