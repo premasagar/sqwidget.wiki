@@ -18,7 +18,7 @@ When controller code is executed, it has the following available to the controll
 
 These objects gives the basics needed to get working on a widget in the controller code.
 
-## Readiness
+## Widget Readiness
 
 When Sqwidget has finished loading your widget and all its plugin dependencies, it will do one of two things:
 
@@ -27,13 +27,9 @@ When Sqwidget has finished loading your widget and all its plugin dependencies, 
 
 Normally, interactive widgets will always call `widget.ready(fn)` with a function.
 
-**widget.ready(function())**
+**widget.ready(function(){})**
 
 Supply a function to sqwidget that will be run when the widget is ready.
-
-## Configuring Sqwidget
-
-See [[Sqwidget configuration]] for details.
 
 ## Rendering Templates
 
@@ -46,6 +42,10 @@ Renders, via the time templating engine, `html`, templated with the keys of the 
 **widget.setTemplate(id, [contents, [place]])**
 
 Renders the text/template template identified by id `id` templated with the keys of the object `contents` to the DOM element or jQuery object `place`.   If  `place` is not provided, the template is rendered to the whole widget container.
+
+## Configuring Sqwidget
+
+See [[Sqwidget configuration]] for details.
 
 
 ## Plugins ##
