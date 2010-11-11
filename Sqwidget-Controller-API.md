@@ -1,4 +1,3 @@
-
 ## Introduction
 
 This is documentation of the API that Sqwidget presents to controller code.  Controller code is javascript that is contained in `<script>` tags in the `<head>` section of a widget source file.  Sqwidget evaluates controller code with a specific set of objects available.  This documents the use of controller code to perform configuration, render templates, manage Sqwidget plugins and other utility functions.
@@ -24,6 +23,24 @@ These objects gives the basics needed to get working on a widget in the controll
 See [[Sqwidget configuration]] for details.
 
 ## Rendering Templates
+
+The tim micro-templating engine is available in sqwidget to render html to your widget.  If you have defined templates inside  `<script type="text/template">` in your widget source, then you can use the following methods to render these templates:
+
+**widget.render(html, contents, place)**
+
+Renders, via the time templating engine, `html`, templated with the keys of the object `contents` to the DOM element or jQuery object `place`
+ 
+**widget.setTemplate(id, contents, place)**
+
+Renders the text/template template identified by id `id' templated with the keys of the object `contents` to the DOM element or jQuery object `place`
+
+
+
+
+
+
+
+
 
 ## Plugins ##
 
