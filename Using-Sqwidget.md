@@ -6,9 +6,9 @@ Here's a quick four step process to building a Sqwidget widget.  For more on get
 
 To quickly build a widget, here's all you need to do is follow these four steps:
 
-1. Create a new blank html page in a text or html editor
+1) Create a new blank html page in a text or html editor
 
-2. Add the widget embed code and sqwidget script tag to it like this... Place a `<div>` containing your widget in the page with some `data-sqwidget` attributes and an `id` attribute and  initial content to display before sqwidget fires up and loads the widget, or to handle the no-javascript case. For example:
+2) Add the widget embed code and sqwidget script tag to it like this... Place a `<div>` containing your widget in the page with some `data-sqwidget` attributes and an `id` attribute and  initial content to display before sqwidget fires up and loads the widget, or to handle the no-javascript case. For example:
 
 ```
     <div id="currency" data-sqwidget="src:template1.html" data-sqwidget-settings="currrency:GBP">
@@ -17,7 +17,7 @@ To quickly build a widget, here's all you need to do is follow these four steps:
     <script src="sqwidget.js" type="text/javascript" charset="utf-8" async="async"></script>
 ```
         
-3. Create a template file (in this case the file is called `template1.html`) containing your widget html, scripts, and templates.  The template file looks something like this:
+3) Create a template file (in this case the file is called `template1.html`) containing your widget html, scripts, and templates.  The template file looks something like this:
 
 ```
     <!doctype html>
@@ -63,4 +63,4 @@ Template files aren't ever displayed as such -- they are loaded by sqwidget base
 
 And then the template body element that contains the _default_ template for this widget (ie. the initial widget content).
 
-4. And then load you page into your browser.  Done.
+4) And then load you page into your browser.  Done.
