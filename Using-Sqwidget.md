@@ -7,15 +7,20 @@ Here's a quick four step process to building a Sqwidget widget.  For more on get
 To quickly build a widget, here's all you need to do is follow these four steps:
 
 1. Create a new blank html page in a text or html editor
+
 2. Add the widget embed code and sqwidget script tag to it like this... Place a `<div>` containing your widget in the page with some `data-sqwidget` attributes and an `id` attribute and  initial content to display before sqwidget fires up and loads the widget, or to handle the no-javascript case. For example:
-```html
-<div id="currency" data-sqwidget="src:template1.html" data-sqwidget-settings="currrency:GBP">Loading currency widget...</div>
-<script src="sqwidget.js" type="text/javascript" charset="utf-8" async="async"></script>
+
+```
+    <div id="currency" data-sqwidget="src:template1.html" data-sqwidget-settings="currrency:GBP">
+        Loading currency widget... 
+    </div>
+    <script src="sqwidget.js" type="text/javascript" charset="utf-8" async="async"></script>
 ```
         
 3. Create a template file (in this case the file is called `template1.html`) containing your widget html, scripts, and templates.  The template file looks something like this:
-```html
-<!doctype html>
+
+```
+    <!doctype html>
     <html>
     <head>
         <title>Currency Sqwidget</title>
@@ -49,10 +54,13 @@ To quickly build a widget, here's all you need to do is follow these four steps:
     </body>
     </html>
 ```
-   This needs explaining a bit.  Template files aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget embed div. So, this page `<head>` contains:
+
+Template files aren't ever displayed as such -- they are loaded by sqwidget based on the data-sqwidget attribute of a widget embed div. So, this page `<head>` contains:
+
    * a script element that calls widget.config() with config information for this sqwidget template, 
    * a script element (or elements) for the controller for this template
    * script elements (type="text/template") that define named templates for overlays, lightboxes, other views and widget pages.
+
 And then the template body element that contains the _default_ template for this widget (ie. the initial widget content).
 
 4. And then load you page into your browser.  Done.
