@@ -21,4 +21,7 @@ The following wiki pages are still under development.  Although unfinished, they
 If you have anything to add to these pages, please do.
 
  * [[Sqwidget template file]] - Explanation of the structure of a template file
-
+ * [[Embedding Sqwidget widgets]]
+ * [[Sqwidget.ready()]] - How to manually initialise sqwidget
+ * [[Sqwidget Plugins]]
+    - [[argonaut]] - Description of the argonaut sqwidget plug-in (for JSON/JSONP requests)
