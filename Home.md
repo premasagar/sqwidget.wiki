@@ -5,7 +5,7 @@ These pages provide detailed information to get you started with sqwidget.  Firs
 ## Pages: 
 
  * [[Sqwidget Tutorial]] - A getting started guide
- * [[Using Sqwidget]] - Another example of using sqwidget to build a simple widget
+ * [[Using Sqwidget]] - A quickstart guide for using sqwidget to build a simple widget
  * [[Sqwidget Controller API]] - API reference for sqwidget
  * [[Sqwidget Configuration]] - Global configuration options for sqwidget
  * [[Developing Sqwidgets]] - Useful tips when developing sqwidgets 
