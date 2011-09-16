@@ -1,4 +1,4 @@
-Welcome to the Sqwidget wiki. _[This documentation is utterly pre-alpha. Watch this space.]_
+Welcome to the Sqwidget wiki. 
 
 Get started by reading the [[Sqwidget Tutorial]].
 
