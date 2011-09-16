@@ -1,7 +1,24 @@
-Welcome to the Sqwidget wiki. 
+# Welcome to the Sqwidget wiki. 
 
-Get started by reading the [[Sqwidget Tutorial]].
+These pages provide detailed information to get you started with sqwidget.  Firstly, if you haven't already, take a look at the [Sqwidget readme](http://github.com/premasagar/sqwidget) for an overview of the project.
 
-Reference Documents:
+## Pages: 
 
-* [[Sqwidget Controller API]]
+ * [[Sqwidget Tutorial]] - A getting started guide
+ * [[Using Sqwidget]] - Another example of using sqwidget to build a simple widget
+ * [[Sqwidget Controller API]] - API reference for sqwidget
+ * [[Sqwidget Configuration]] - Global configuration options for sqwidget
+ * [[Developing Sqwidgets]] - Useful tips when developing sqwidgets 
+ * [[Sqwidget Loading sequence]] - An overview of the initialisation process
+ * [[Samples]] - See a few sqwidget widgets 
+ * [[Plugins]] - Real-world examples of plugins/projects that use sqwidget
+
+
+## Pages under development:
+
+The following wiki pages are still under development.  Although unfinished, they may provide helpful information.  
+
+If you have anything to add to these pages, please do.
+
+ * [[Sqwidget template file]] - Explanation of the structure of a template file
+
