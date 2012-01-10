@@ -1,4 +1,4 @@
-This tutorial leads you through all that is need to get started working with Sqwidget to build you own easily-deployable widget.  We begin with a very simple embedded block of text and move all the way through to something more complex and more useful. 
+This tutorial leads you through all that is need to get started working with Sqwidget to build your own easily-deployable widget.  We begin with a very simple embedded block of text and move all the way through to something more complex and more useful. 
 
 All the examples here are available in the sqwidget repository at [[https://github.com/premasagar/sqwidget/tree/master/tutorials/]]
 
