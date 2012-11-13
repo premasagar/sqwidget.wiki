@@ -37,11 +37,11 @@ The tim micro-templating engine is available in sqwidget to render html to your 
 
 **widget.render(html, [contents, [place]])**
 
-Renders, via the time templating engine, `html`, templated with the keys of the object `contents` to the DOM element or jQuery object `place`. If `place` is not provided, the template is rendered to the whole widget container.
+Renders, via the tim templating engine, `html`, templated with the keys of the object `contents` to the DOM element or jQuery selector `place`. If `place` is not provided, the template is rendered to the whole widget container.
  
 **widget.setTemplate(id, [contents, [place]])**
 
-Renders the text/template template identified by id `id` templated with the keys of the object `contents` to the DOM element or jQuery object `place`.   If  `place` is not provided, the template is rendered to the whole widget container.
+Renders the text/template template identified by id `id` templated with the keys of the object `contents` to the DOM element or jQuery selector `place`.   If  `place` is not provided, the template is rendered to the whole widget container.
 
 ## Configuring Sqwidget
 
