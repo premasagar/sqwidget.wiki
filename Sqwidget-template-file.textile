@@ -29,6 +29,20 @@ h4. HTML Template Files
 
 h4. Compiled Javascript
 
+You use compiled JS if you need to load your template cross-domain. Here's a 'hello world' example:
+
+<pre><code>
+Sqwidget.templateText({ "type": "hello", "template": "<!doctype html><html><head><style>body{background-color: #f00;}</style></head><body><p>Hello world</p></body></html>"});
+</code></pre>
+
+loaded by the following div:
+
+<pre><code>
+<div data-sqwidget="src:http://example.com/hello.js"></div>
+<script async type="text/javascript"  src="http://example.com/sqwidget.js"></script>
+</code></pre>
+
+The key here is that the compiled JS template source file is named hello.js and that <strong>type:</strong> parameter is named the same (minus the .js). So, if your src template was foo.js your <strong>type:</strong> value should be <strong>foo</strong>.
 
 h3. Template Configuration
 
