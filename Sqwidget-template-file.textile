@@ -1,7 +1,5 @@
 A sqwidget widget is defined in a Sqwidget template file.  This defines the behaviours, dependencies, html templates and controller javascript for a type of widget.  When we talk about templates here, we are talking about the template of a whole widget, not just an html template.
 
-__This is still under development, so the way templates behave may well change in the future, though it is converging to a nice tidy way of making widgets.__
-
 h3. How are template files used?
 
 Templates are named in the src property of an embed code. The src property indicates which template to load.
@@ -43,6 +41,8 @@ loaded by the following div:
 </code></pre>
 
 The key here is that the compiled JS template source file is named hello.js and that <strong>type:</strong> parameter is named the same (minus the .js). So, if your src template was foo.js your <strong>type:</strong> value should be <strong>foo</strong>.
+
+See /tools/build-crossdomain.html in the repo for a converter tool. It accepts the HTML used in a same-domain HTML template and converts it into the contents required for a JS-based cross-domain template.
 
 h3. Template Configuration
 
