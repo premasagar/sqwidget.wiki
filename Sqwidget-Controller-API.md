@@ -31,6 +31,8 @@ Normally, interactive widgets will always call `widget.ready(fn)` with a functio
 
 Supply a function to sqwidget that will be run when the widget is ready.
 
+You'll also need to call `widget.setTemplate('default');` to render your widget. The `'default'` template is the content of your `<body>` tag. If you have defined other templates, you could call these instead.
+
 ## Rendering Templates
 
 The tim micro-templating engine is available in sqwidget to render html to your widget.  If you have defined templates inside  `<script type="text/template">` in your widget source, then you can use the following methods to render these templates:
@@ -51,6 +53,5 @@ See [[Sqwidget configuration]] for details.
 ## Plugins ##
 
 ## Settings ##
-
 
 
