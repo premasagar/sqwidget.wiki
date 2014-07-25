@@ -1,3 +1,9 @@
+##  OUTDATED WIKI
+
+The documentation below is for the previous version of Sqwidget, which has since been rewritten with a new architecture and API. The documentation is kept for reference only.
+
+***
+
 # Welcome to the Sqwidget wiki. 
 
 These pages provide detailed information to get you started with sqwidget.  Firstly, if you haven't already, take a look at the [Sqwidget readme](http://github.com/premasagar/sqwidget) for an overview of the project.
